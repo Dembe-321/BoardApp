@@ -6,22 +6,12 @@
 **Lecturer:** Mr P Kruger  
 **Assessment:** Practical Assessment 2 (2026)
 
-## 📝 Project Overview
+##  Project Overview
 This project is an ASP.NET Core MVC web application named **BoardAppDB**. It is designed to manage a database of microcontroller boards. The application replaces the static list from Practical Assessment 1 by implementing a fully functional SQLite database using Entity Framework Core. 
 
 The system allows users to perform full CRUD (Create, Read, Update, Delete) operations on board records while following strict MVC design patterns, the Repository Pattern, and Dependency Injection.
 
-## 👥 Group Members
-*CRITICAL: Your student numbers must be in the file headers of your .cs files AND documented here to avoid a 10% deduction.*
-
-| Student Name | Student Number | Role |
-| :--- | :--- | :--- |
-| [Group Leader Name] | [Student Number] | Group Leader |
-| [Group Member 2 Name] | [Student Number 2] | Developer |
-| [Group Member 3 Name] | [Student Number 3] | Developer |
-*(Ensure the project folder name is the Group Leader's student number as per instructions)*
-
-## ✨ Features Implemented
+##  Features Implemented
 - **Database Integration:** Connected to a local SQLite database (`BoardAppDB.db`) using Entity Framework Core (.NET 8.0).
 - **Repository Pattern:** Utilizes `IBoard` and `BoardRepo` to decouple data access from the controllers.
 - **Dependency Injection:** `BoardContext`, `DBInitializerRepo`, and `BoardRepo` are registered and injected via `Program.cs`.
@@ -37,37 +27,7 @@ The system allows users to perform full CRUD (Create, Read, Update, Delete) oper
 - **ORM:** Entity Framework Core
 - **IDE:** Visual Studio 2022 (or later)
 
-## 📁 Project Structure
-```text
-BoardAppDB/
-├── BoardAppDB.sln
-├── BoardAppDB/
-│   ├── BoardAppDB.csproj
-│   ├── Program.cs
-│   ├── appsettings.json
-│   ├── Database/
-│   │   └── BoardAppDB.db (Created on first run)
-│   ├── Controllers/
-│   │   ├── BoardController.cs
-│   │   └── HomeController.cs
-│   ├── Data/
-│   │   └── BoardContext.cs
-│   ├── Infrastructure/
-│   │   └── VerifyFlashSizeAttribute.cs
-│   ├── Interfaces/
-│   │   ├── IBoard.cs
-│   │   └── IDBInitializer.cs
-│   ├── Models/
-│   │   ├── Board.cs
-│   │   └── ErrorViewModel.cs
-│   ├── Repositories/
-│   │   ├── BoardRepo.cs
-│   │   └── DBInitializerRepo.cs
-│   └── Views/
-│       ├── Board/ (Create, Delete, Details, Edit, Index)
-│       └── Home/
-
-Database Setup Notes
+  Database Setup Notes
 Connection String: Data Source=Database/BoardAppDB.db (Note: using a forward slash / for cross-platform compatibility, as required).
 
 Folder Requirement: The Database folder must be created manually in the project root before running the app.
@@ -100,3 +60,33 @@ The application will automatically create the database, seed the 10 boards, and 
 Click on "Board Maintenance" in the top navigation bar to view the list of boards.
 
 Use the "Add new board", "Edit", "Details", and "Delete" links to test the CRUD functionality.
+
+## 📁 Project Structure
+```text
+BoardAppDB/
+├── BoardAppDB.sln
+├── BoardAppDB/
+│   ├── BoardAppDB.csproj
+│   ├── Program.cs
+│   ├── appsettings.json
+│   ├── Database/
+│   │   └── BoardAppDB.db (Created on first run)
+│   ├── Controllers/
+│   │   ├── BoardController.cs
+│   │   └── HomeController.cs
+│   ├── Data/
+│   │   └── BoardContext.cs
+│   ├── Infrastructure/
+│   │   └── VerifyFlashSizeAttribute.cs
+│   ├── Interfaces/
+│   │   ├── IBoard.cs
+│   │   └── IDBInitializer.cs
+│   ├── Models/
+│   │   ├── Board.cs
+│   │   └── ErrorViewModel.cs
+│   ├── Repositories/
+│   │   ├── BoardRepo.cs
+│   │   └── DBInitializerRepo.cs
+│   └── Views/
+│       ├── Board/ (Create, Delete, Details, Edit, Index)
+│       └── Home/
